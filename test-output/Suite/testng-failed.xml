@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="Regression Tests(failed)">
+    <classes>
+      <class name="com.letcode.tests.EditPageTest_TC001">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyEditPageElements"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.letcode.tests.EditPageTest_TC001 -->
+      <class name="com.letcode.tests.DropDownPageTest_TC003">
+        <methods>
+          <include name="verifyDropdownSelections"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.letcode.tests.DropDownPageTest_TC003 -->
+      <class name="com.letcode.tests.ClickPageTest_TC002">
+        <methods>
+          <include name="verifyClickPageActions"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.letcode.tests.ClickPageTest_TC002 -->
+    </classes>
+  </test> <!-- Regression Tests(failed) -->
+</suite> <!-- Failed suite [Suite] -->

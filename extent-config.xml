@@ -1,0 +1,10 @@
+<extentreports>
+    <configuration>
+        <theme>dark</theme>
+        <encoding>utf-8</encoding>
+        <protocol>HTTPS</protocol>
+        <reportName>LetCode Automation Report</reportName>
+        <documentTitle>Automation Execution Report</documentTitle>
+        <timeStampFormat>dd-MMM-yyyy HH:mm:ss</timeStampFormat>
+    </configuration>
+</extentreports>
