@@ -18,27 +18,30 @@ public class BaseTest {
 
     public WebDriver driver;
     public Logger log = LogManager.getLogger(BaseTest.class);
-    
 
     @BeforeMethod
     @Parameters("browser")
     public void setUp(@Optional("chrome") String browserName, ITestContext context) {
-        
-        driver = DriverFactory.initDriver(browserName);
-        context.setAttribute("driver", driver);
 
         log.info("===== Test Started =====");
 
-        ConfigReader config = new ConfigReader();
-        String url = config.getProperty("url");
+        // Create driver
+        driver = DriverFactory.initDriver(browserName);
+
+        // Store driver in context for Extent listener (screenshots)
+        context.setAttribute("driver", driver);
+
+        // Read URL from config (static method call)
+        String url = ConfigReader.getProperty("url");
 
         driver.manage().window().maximize();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 
+        log.info("Navigating to URL: " + url);
         driver.get(url);
+
+        log.info("Setup Completed Successfully");
     }
-
-
 
     @AfterMethod
     public void tearDown() {

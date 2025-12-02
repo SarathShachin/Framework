@@ -40,7 +40,7 @@ public class EditPageTest_TC001 extends BaseTest {
         // Step 6: Check read-only field
         log.info("Checking read-only field...");
         Assert.assertTrue(edit.isReadOnlyField(), "Field should be read-only!");
-        Assert.fail("Intentionally failing TC001 for testing Screenshot & Extent Report");
+        //Assert.fail("Intentionally failing TC001 for testing Screenshot & Extent Report");
 
         log.info("TC001 - Edit Page Test Completed Successfully");
     }

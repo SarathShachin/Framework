@@ -18,17 +18,7 @@ public class ConfigReader {
         }
     }
 
-    // Generic method (best practice)
-    public String getProperty(String key) {
+    public static String getProperty(String key) {
         return prop.getProperty(key);
-    }
-
-    // Convenience methods (optional)
-    public static String getUrl() {
-        return prop.getProperty("url");
-    }
-
-    public static String getBrowser() {
-        return prop.getProperty("browser");
     }
 }
